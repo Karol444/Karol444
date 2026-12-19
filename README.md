@@ -18,4 +18,4 @@ Estou **buscando oportunidades na área de TI**, especialmente em suporte e dese
 
 ## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/karolina-de-paula-2a3a2b240/)
+- [LinkedIn](https://www.linkedin.com/in/karolina-pereira-1662881a9/)
